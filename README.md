@@ -28,7 +28,7 @@ Whether you are crafting eerie psychological horror ambience for **Unreal Engine
 
 Everything is pre-packaged inside the archive (AI model, SFZ soundbanks, `sfizz` engine, and `FFmpeg`). No Python, CUDA toolkit, or setup is needed!
 
-1. 👉 <a href="https://drive.google.com/file/d/1ILG_gSzcWHc9aWY35vKKKscS9aQCrrHY/view?usp=sharing" target="_blank" rel="noopener noreferrer"><strong>Download Portable <code>.zip</code> via Google Drive</strong></a>
+1. 👉 <a href="https://drive.google.com/file/d/1ZZ_svg5DTGICmTC2zBWNCgLr-YUn6l_w/view?usp=sharing" target="_blank" rel="noopener noreferrer"><strong>Download Portable <code>.zip</code> via Google Drive</strong></a>
 2. Extract the `.zip` archive to any user folder on your PC (e.g., `Desktop` or `D:\AudioStudio` — *avoid `C:\Program Files` so the app can write rendered audio to its `downloads` folder*).
 3. Open the extracted folder and double-click **`app.exe`**.
 
