@@ -70,6 +70,28 @@ No Python, CUDA toolkit, or coding setup required!
 
 ---
 
+## 🚀 Future Updates & Roadmap
+
+Planned upgrades and architectural milestones to evolve **AI Transcription & Horror Sound Studio** into a complete indie game audio & sound design workstation:
+
+### 🟢 Phase 1: Workflow & Batch Automation *(v1.1)*
+- [ ] **📂 Batch Folder Processing:** Drag-and-drop an entire directory of audio (`.wav`/`.mp3`) or `.mid` files to transcribe, humanize, and render complete horror ambience packs unattended.
+- [ ] **⚡ Dynamic Hardware Badge & Auto-Tuning:** Live detection in the top status bar showing `CUDA (GPU)` vs. `CPU` mode, automatically adjusting thread/batch workers for optimal speed on any machine.
+- [ ] **💾 Custom FX Preset Manager:** Save, load, and share custom JSON sound-design presets (e.g., *Abandoned Asylum*, *Subterranean Drone*, *Music Box Nightmare*) storing SFZ CC values and FFmpeg chain settings.
+- [ ] **🪟 Responsive Window & Fullscreen Dock:** Auto-scaling layout with persistent user window size and one-click folder reveal (`Open Output Folder`) directly from the transport bar.
+
+### 🟡 Phase 2: Multi-Instrument Synthesis & DSP *(v1.2)*
+- [ ] **🎛️ A/B Dual-Instrument Stem Layering:** Render a single MIDI performance simultaneously through two engines (e.g., *Salamander Grand Piano* + *Shinyguitar Drone*) and blend them via a real-time Balance/Crossfade fader.
+- [ ] **🎸 Custom `.sfz` Bank Loader:** Browse and load any third-party SFZ library (orchestral strings, dark choirs, analog synths, bowed metal) with automatic `$sample_dir` path resolution.
+- [ ] **🔁 Seamless Game-Loop Generator:** Automated zero-crossing detection and equal-power crossfade tail wrapping to export click-free looping `.wav`/`.ogg` cues for **Unreal Engine 5**.
+- [ ] **🔊 Convolution Reverb (Impulse Responses):** Load real-world `.wav` Impulse Responses (cathedrals, underground tunnels, metallic cisterns) via FFmpeg's `afir` filter for hyper-realistic spatial depth.
+
+### 🔴 Phase 3: Interactive MIDI & Stem Separation *(v2.0)*
+- [ ] **🎹 Built-In Interactive Piano-Roll Editor:** Inspect, transpose, delete stray AI notes, or tweak individual note velocities inside the UI before triggering the SFZ render.
+- [ ] **✂️ AI Source Separation (Demucs Integration):** Extract isolated piano, guitar, or melody stems from full mixed songs/YouTube tracks before running ByteDance MIDI transcription.
+- [ ] **🎼 Scale Quantizer & Dark Mode Remapper:** Automatically snap transcribed notes into unsettling scales (*Phrygian Dominant*, *Harmonic Minor*, *Diminished / Whole-Tone*) to instantly transform any melody into a horror theme.
+- [ ] **🔌 Unreal Engine 5 MetaSounds Bridge:** One-click export with structured naming conventions (`SC_`, `SW_`) and JSON metadata ready for direct UE5 Content Browser import.
+
 ## 🛠️ Running From Source (Developers)
 
 If you want to modify the code or build the executable yourself:
